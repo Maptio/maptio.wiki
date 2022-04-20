@@ -1,13 +1,19 @@
 ## 👋  Welcome to Maptio help & support.
 
->> Watch our 8-minute explainer video
+### Overview of Maptio
+[Watch our 8-minute tour video](https://www.youtube.com/watch?v=UUe4vvgpYus)
 
->> Learn how to use all of our features
-Creating circles
-Tags
-Adding people to circles
-Working with roles
-Creating links to external documents and resources
+### Learn how to use Maptio
+* Creating and editing circles
+* Using tags
+* Adding and inviting people
+* Working with roles
+* Creating links to external documents and resources
+* Share a map on a public URL or embed in another website
+* User permission types
+* Maptio's circles and expanded views
+* Maptio's network map view
+* The people directory
 
 ### Talk to a human
 If you're new to Maptio you can book a [free onboarding Zoom call](https://calendly.com/tomnixon/maptio-onboarding). It takes about 30-45 minutes.
