@@ -1,9 +1,9 @@
 ## 👋  Welcome to Maptio help & support.
 
-### Overview of Maptio
+### 👀 Overview of Maptio
 [Watch our 8-minute tour video](https://www.youtube.com/watch?v=UUe4vvgpYus)
 
-### Learn how to use Maptio
+### 👩🏽‍🏫  Learn how to use Maptio
 * Creating and editing circles
 * Using tags
 * Adding and inviting people
@@ -15,9 +15,7 @@
 * Maptio's network map view
 * The people directory
 
-### Talk to a human
-If you're new to Maptio you can book a [free onboarding Zoom call](https://calendly.com/tomnixon/maptio-onboarding). It takes about 30-45 minutes.
-
-Existing Maptio customers can also [book a free 30-minute mastery call](https://calendly.com/tomnixon/30min) to help you with anything you need.
-
-Can't find a time that works for you for these calls? Email [support@maptio.com](mailto:support@maptio.com) and let us know your time zone and availability and we'll find a time.
+### 👩🏿‍💻 Talk to a human
+* New to Maptio? [Book a free onboarding Zoom call](https://calendly.com/tomnixon/maptio-onboarding). It takes about 30-45 minutes.
+* Existing Maptio customer? [Book a free 30-minute mastery call](https://calendly.com/tomnixon/30min) to help you with anything you need.
+* Can't find a time that works for you? Email [support@maptio.com](mailto:support@maptio.com) and let us know your time zone and availability and we'll find a time.
