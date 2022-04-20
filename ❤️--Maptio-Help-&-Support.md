@@ -1,7 +1,7 @@
 ## 👋  Welcome to Maptio help & support.
 
 ### 👀 Overview of Maptio
-[Watch our 8-minute tour video](https://www.youtube.com/watch?v=UUe4vvgpYus)
+* [Watch our 8-minute tour video](https://www.youtube.com/watch?v=UUe4vvgpYus)
 
 ### 👩🏽‍🏫  Learn how to use Maptio
 * Creating and editing circles
