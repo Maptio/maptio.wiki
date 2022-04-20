@@ -1,8 +1,16 @@
 ## Welcome to our help and support hub.
 
-**If you can't find the help you need here, email us at [support@maptio.com](mailto:support@maptio.com) and we'll get back to you quickly.**
+### Overview of Maptio
+Watch our 8-minute explainer video
 
-## Talk to a real human
+### Creating a map
+Creating circles
+Tags
+Adding people to circles
+Working with roles
+Creating links to external documents and resources
+
+### Talk to a real human
 If you're new to Maptio you can book a [free onboarding Zoom call](https://calendly.com/tomnixon/maptio-onboarding). It takes about 30-45 minutes.
 
 Existing Maptio customers can also [book a free 30-minute mastery call](https://calendly.com/tomnixon/30min) to help you with anything you need.
