@@ -5,7 +5,7 @@
 
 ### 👩🏽‍🏫  Learn how to use Maptio
 * [Creating and editing circles](https://github.com/Maptio/maptio/wiki/Creating-and-editing-circles)
-* Using tags
+* [Using tags](Using-tags)
 * Adding and inviting people
 * Working with roles
 * Creating links to external documents and resources
