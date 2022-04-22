@@ -4,9 +4,9 @@
 * [Watch our 8-minute tour video](https://www.youtube.com/watch?v=UUe4vvgpYus)
 
 ### 👩🏽‍🏫  Learn how to use Maptio
-* [Creating and editing circles](https://github.com/Maptio/maptio/wiki/Creating-and-editing-circles)
+* [Creating and editing circles](Creating-and-editing-circles)
 * [Using tags](Using-tags)
-* Adding and inviting people
+* [Adding and inviting people](Adding-and-inviting-people)
 * Working with roles
 * Creating links to external documents and resources
 * Share a map on a public URL or embed in another website
