@@ -7,7 +7,7 @@
 * [Creating and editing circles](Creating-and-editing-circles)
 * [Using tags](Using-tags)
 * [Adding and inviting people](Adding-and-inviting-people)
-* Working with roles
+* [Working with roles](Working-with-roles)
 * Creating links to external documents and resources
 * Share a map on a public URL or embed in another website
 * User permission types
