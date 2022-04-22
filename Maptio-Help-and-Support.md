@@ -11,7 +11,7 @@
 * [Creating links to external documents and resources](Creating-links-to-external-documents-and-resources)
 * [Share a map on a public URL or embed in another website](Share-a-map-on-a-public-URL-or-embed-in-another-website)
 * [User permission types](User-permission-types)
-* Circles and expanded views
+* [Circles and expanded views](Circles-and-expanded-views)
 * Network map view
 * People directory
 
