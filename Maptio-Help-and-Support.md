@@ -9,7 +9,7 @@
 * [Adding and inviting people](Adding-and-inviting-people)
 * [Working with roles](Working-with-roles)
 * [Creating links to external documents and resources](Creating-links-to-external-documents-and-resources)
-* Share a map on a public URL or embed in another website
+* [Share a map on a public URL or embed in another website](Share-a-map-on-a-public-URL-or-embed-in-another-website)
 * User permission types
 * Maptio's circles and expanded views
 * Maptio's network map view
