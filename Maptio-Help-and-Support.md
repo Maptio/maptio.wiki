@@ -13,7 +13,7 @@
 * [User permission types](User-permission-types)
 * [Circles and expanded views](Circles-and-expanded-views)
 * [Network map view](Network-map-view)
-* People directory
+* [People directory](People-directory)
 
 ### 👩🏿‍💻 Talk to a human
 * Email the team [support@maptio.com](mailto:support@maptio.com) and we'll get back to you quickly
