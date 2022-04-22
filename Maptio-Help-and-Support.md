@@ -10,10 +10,10 @@
 * [Working with roles](Working-with-roles)
 * [Creating links to external documents and resources](Creating-links-to-external-documents-and-resources)
 * [Share a map on a public URL or embed in another website](Share-a-map-on-a-public-URL-or-embed-in-another-website)
-* User permission types
-* Maptio's circles and expanded views
-* Maptio's network map view
-* The people directory
+* [User permission types](User-permission-types)
+* Circles and expanded views
+* Network map view
+* People directory
 
 ### 👩🏿‍💻 Talk to a human
 * Email the team [support@maptio.com](mailto:support@maptio.com) and we'll get back to you quickly
