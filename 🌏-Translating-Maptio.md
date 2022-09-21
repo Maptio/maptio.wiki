@@ -20,7 +20,9 @@ If you're unable to get into Weblate, stuck with the translation of a particular
 
 <br>
 
-## Translating strings with code
+## Dealing with specific types of strings
+
+### Translating strings with code
 
 Some translatable strings within Maptio contain bits of code, here's a video explaining how to deal with them:
 
@@ -31,7 +33,7 @@ Links to what was mentioned in the video:
 
 <br>
 
-## Translating expressions with quantities (ICU Expressions - Plural)
+### Translating expressions with quantities (ICU Expressions - Plural)
 
 Some of bits of code within the translatable strings use a specific syntax for dealing with conjugating words like 'circle' or 'map' when dealing with more than one of these objects. Here's how to deal with this syntax:
 
@@ -43,7 +45,7 @@ Links to what was mentioned in the video:
 
 <br>
 
-## Translating strings with conditionally appearing words (ICU Expressions - Select)
+### Translating strings with conditionally appearing words (ICU Expressions - Select)
 
 A similar syntax is used for dealing with conditionally appearing words. Find out more in this video:
 
@@ -54,7 +56,7 @@ Links to what was mentioned in the video:
 
 <br>
 
-## Translating strings with user-defined words
+### Translating strings with user-defined words
 
 In Maptio, you can configure some words in organisation settings. In languages other than English we often need to take their conjugation into account. This is hard to do well, here's the approach we recommend to translating these strings:
 
