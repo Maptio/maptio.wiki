@@ -10,7 +10,7 @@ To get started, please watch our short introductory video:
 ## Useful links
 
 * [Maptio translation project in Weblate](https://hosted.weblate.org/projects/maptio/)
-* [Staging version of Maptio for previewing translations](https://maptio-staging.herokuapp.com/)
+* [Staging version of Maptio for previewing translations](https://maptio-staging.herokuapp.com/) (See more information about previewing your changes [below.]())
 
 <br>
 
