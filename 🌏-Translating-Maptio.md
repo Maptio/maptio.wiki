@@ -1,5 +1,3 @@
-# 🌏 Translating Maptio
-
 ## Getting started
 To get started, please watch our short introductory video:
 
