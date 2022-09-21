@@ -4,3 +4,28 @@
 To get started, please watch our short introductory video:
 
 [![Screenshot from introductory video linking to youtube](https://img.youtube.com/vi/-FnMhbs8mfQ/0.jpg)](https://www.youtube.com/watch?v=-FnMhbs8mfQ)
+
+
+## Translating strings with code
+
+[![Video screenshot linking to youtube](https://img.youtube.com/vi/-1IbIVjoS1s/0.jpg)](https://www.youtube.com/watch?v=-1IbIVjoS1s) 
+
+
+## Translating expressions with quantities (ICU Expressions - Plural)
+
+[![Video screenshot linking to youtube](https://img.youtube.com/vi/2ACK7Uq4M6E/0.jpg)](https://www.youtube.com/watch?v=2ACK7Uq4M6E) 
+
+
+## Translating strings with conditionally appearing words (ICU Expressions - Select)
+
+[![Video screenshot linking to youtube](https://img.youtube.com/vi/tikPesrEkgQ/0.jpg)](https://www.youtube.com/watch?v=tikPesrEkgQ) 
+
+
+## Translating strings with user-defined words
+
+[![Video screenshot linking to youtube](https://img.youtube.com/vi/9-clgf8jsWA/0.jpg)](https://www.youtube.com/watch?v=9-clgf8jsWA) 
+
+
+## Previewing and testing your translations within Maptio 
+
+[![Video screenshot linking to youtube](https://img.youtube.com/vi/n7mAvyCbe5Q/0.jpg)](https://www.youtube.com/watch?v=n7mAvyCbe5Q) 
