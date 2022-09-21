@@ -4,4 +4,4 @@
 If you're looking for information on how to use Maptio, check out our [Learning Hub](https://learning.maptio.com).
 
 ### 🌎 Translations
-Help on localising Maptio coming soon!
+Learn more about localising Maptio to make it available in your language.
