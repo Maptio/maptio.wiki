@@ -8,6 +8,8 @@ To get started, please watch our short introductory video:
 
 ## Translating strings with code
 
+Some translatable strings within Maptio contain bits of code, here's a video explaining how to deal with them:
+
 [![Video screenshot linking to youtube](https://img.youtube.com/vi/-1IbIVjoS1s/0.jpg)](https://www.youtube.com/watch?v=-1IbIVjoS1s) 
 
 
