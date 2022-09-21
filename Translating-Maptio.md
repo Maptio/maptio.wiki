@@ -8,8 +8,8 @@ To get started, please watch our short introductory video:
 
 ## Useful links
 
-[Maptio translation project in Weblate](https://hosted.weblate.org/browse/maptio)
-[Staging version of Maptio for previewing translations](https://maptio-staging.herokuapp.com/)
+* [Maptio translation project in Weblate](https://hosted.weblate.org/browse/maptio)
+* [Staging version of Maptio for previewing translations](https://maptio-staging.herokuapp.com/)
 
 ## Translating strings with code
 
