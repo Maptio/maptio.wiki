@@ -61,6 +61,9 @@ You can find all of these strings here:
 
 ## Previewing and testing your translations within Maptio 
 
+In the last video, you can find out how to preview your changes. I also walk you through the application to try and show you most of the places were translatable strings can be found. This is rather long, apologies! If you already know Maptio, you might want to skip this. Another idea might be to watch this video as part of final testing and just walk through Maptio with me to test your translation inside the app :)
+
+
 [![Video screenshot linking to youtube](https://img.youtube.com/vi/n7mAvyCbe5Q/0.jpg)](https://www.youtube.com/watch?v=n7mAvyCbe5Q)
 
 Links to what was mentioned in the video:
