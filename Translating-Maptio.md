@@ -6,6 +6,11 @@ To get started, please watch our short introductory video:
 [![Screenshot from introductory video linking to youtube](https://img.youtube.com/vi/-FnMhbs8mfQ/0.jpg)](https://www.youtube.com/watch?v=-FnMhbs8mfQ)
 
 
+## Useful links
+
+[Maptio translation project in Weblate](https://hosted.weblate.org/browse/maptio)
+[Staging version of Maptio for previewing translations](https://maptio-staging.herokuapp.com/)
+
 ## Translating strings with code
 
 Some translatable strings within Maptio contain bits of code, here's a video explaining how to deal with them:
