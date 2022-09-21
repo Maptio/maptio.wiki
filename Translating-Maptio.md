@@ -17,10 +17,19 @@ Some translatable strings within Maptio contain bits of code, here's a video exp
 
 [![Video screenshot linking to youtube](https://img.youtube.com/vi/-1IbIVjoS1s/0.jpg)](https://www.youtube.com/watch?v=-1IbIVjoS1s) 
 
+Links to what was mentioned in the video:
+* [All strings with code in Weblate](https://hosted.weblate.org/browse/maptio/maptio-application/en_US/?q=label:%22Code%22)
+
 
 ## Translating expressions with quantities (ICU Expressions - Plural)
 
+Some of bits of code within the translatable strings use a specific syntax for dealing with conjugating words like 'circle' or 'map' when dealing with more than one of these objects. Here's how to deal with this syntax
+
 [![Video screenshot linking to youtube](https://img.youtube.com/vi/2ACK7Uq4M6E/0.jpg)](https://www.youtube.com/watch?v=2ACK7Uq4M6E) 
+
+Links to what was mentioned in the video:
+* [All strings with quantities in Weblate](https://hosted.weblate.org/browse/maptio/maptio-application/en_US/?q=label:%22ICU%20plural%22)
+* [Check how to deal with quantities in your language](https://www.unicode.org/cldr/cldr-aux/charts/29/supplemental/language_plural_rules.html)
 
 
 ## Translating strings with conditionally appearing words (ICU Expressions - Select)
