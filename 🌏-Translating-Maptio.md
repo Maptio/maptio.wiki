@@ -35,7 +35,7 @@ Links to what was mentioned in the video:
 
 ### Translating expressions with quantities (ICU Expressions - Plural)
 
-Some of bits of code within the translatable strings use a specific syntax for dealing with conjugating words like 'circle' or 'map' when dealing with more than one of these objects. Here's how to deal with this syntax:
+Some of the bits of code within the translatable strings use a specific syntax for dealing with conjugating words like 'circle' or 'map' when dealing with more than one of these objects. Here's how to deal with this syntax:
 
 [![Video screenshot linking to youtube](https://img.youtube.com/vi/2ACK7Uq4M6E/0.jpg)](https://www.youtube.com/watch?v=2ACK7Uq4M6E) 
 
